@@ -1,0 +1,11 @@
+{
+  "name": "claude-design-mcp",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Local design studio MCP — generates HTML designs via your local `claude -p`. Zero dependencies, no API key, no reverse engineering.",
+  "bin": { "claude-design-mcp": "server.mjs" },
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
